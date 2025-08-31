@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfólio | Amanda Guilherme de Carvalho</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#topo" aria-label="Ir para o topo">
+        <div class="title">Amanda Guilherme de Carvalho</div>
+      </a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div id="topo" class="container">
+
+    <!-- SOBRE -->
+    <div id="sobre" class="about-grid" style="margin-bottom: 60px;">
+      <div class="intro">
+        <h1>Olá, eu sou Amanda!</h1>
+        <p>
+          Estou cursando Engenharia de Software pela Uninter e atuo na área de desenvolvimento.
+          Minha jornada com a programação começou aos 14 anos, quando descobri o quanto a tecnologia poderia transformar
+          ideias em soluções reais.
+          Além da tecnologia, tenho grande paixão por atividades que me inspiram e fortalecem: pratico musculação, gosto
+          de ler, assistir filmes e ouvir música como forma de inspiração e criatividade.
+        </p>
+      </div>
+      <div class="profile-card">
+        <div class="avatar">
+          <img src="images/foto.png" alt="Foto de Amanda Guilherme">
+        </div>
+        <h3>Amanda Guilherme</h3>
+        <p class="muted">Desenvolvedora Fullstack</p>
+      </div>
+    </div>
+
+    <!-- FORMAÇÃO -->
+    <div id="formacao" style="margin-bottom: 60px;">
+      <h2 class="section-title">Formação & Habilidades</h2>
+      <div class="timeline">
+        <div class="epoch">
+          <strong>Ensino Médio/Técnico</strong> — CEFET-MG
+        </div>
+        <div class="epoch">
+          <strong>Bacharelado em Engenharia de Software</strong> — UNINTER — <em>Em andamento</em>
+        </div>
+        <div class="epoch">
+          <strong>Frontend</strong> — HTML, CSS, JavaScript (JS), TypeScript (TS), Vue.js, Tailwind CSS, Bootstrap
+        </div>
+        <div class="epoch">
+          <strong>Backend</strong> — Laravel, PHP, Java, C, C++
+        </div>
+        <div class="epoch">
+          <strong>Bancos de Dados</strong> — MySQL
+        </div>
+      </div>
+    </div>
+
+    <!-- PORTFÓLIO -->
+    <div id="portfolio" style="margin-bottom: 60px;">
+      <h2 class="section-title">Portfólio</h2>
+      <div class="works">
+        <div class="work">
+          <div class="body">
+            <h4>Editor de Texto</h4>
+            <p>Sistema de edições e textos (mini word)</p>
+            <a href="https://amandaguilherme.github.io/editor/">Ver projeto</a>
+          </div>
+        </div>
+        <div class="work">
+          <div class="body">
+            <h4>Gerenciamento de Gastos</h4>
+            <p>Sisteminha para gerenciar entradas e saídas financeiras de uma conta</p>
+            <a href="https://amandaguilherme.github.io/gerenciador/">Ver projeto</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTATO -->
+    <div id="contato">
+      <h2 class="section-title">Contato</h2>
+        <!-- Utilizando form para realizar as validações de obrigatoriedade e validar o email -->
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="name">Nome</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Mensagem</label>
+          <textarea id="message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+
+  </div>
+
+  <footer>
+    © <span id="ano"></span> • Amanda Guilherme de Carvalho — HTML & CSS puros
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
